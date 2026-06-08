@@ -86,7 +86,6 @@ En un heap, la propiedad solo garantiza que el padre es menor que los hijos, per
 
 Cuando el nodo tiene hijo derecho (`right != nullptr`), el sucesor inorden está dentro del subárbol derecho. Se baja al hijo derecho y luego se desciende por la izquierda repetidamente hasta el nodo más a la izquierda. Este nodo es el menor valor del subárbol derecho, y por lo tanto el inmediatamente mayor que el nodo actual.
 
-```cpp
 if (right != nullptr) {
     s = right;
     while (s->left != nullptr) {
@@ -418,7 +417,6 @@ Para mantener la invariante de que cada nodo tiene **como máximo** un hijo izqu
 
 **3. Explica cómo size() de BinNode recorre el subárbol.**
 
-```cpp
 std::size_t size() const {
     const std::size_t ls = (left == nullptr) ? 0U : left->size();
     const std::size_t rs = (right == nullptr) ? 0U : right->size();
