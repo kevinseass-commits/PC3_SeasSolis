@@ -1,0 +1,60 @@
+============================================
+  PC3 - AtCoder ABC306 E - Best Performances
+  Tests unitarios
+============================================
+
+=== TEST 1: Muestra oficial ===
+  Update 1: got=5 expected=5 [OK]
+  Update 2: got=6 expected=6 [OK]
+  Update 3: got=8 expected=8 [OK]
+  Update 4: got=8 expected=8 [OK]
+  Update 5: got=15 expected=15 [OK]
+  Update 6: got=13 expected=13 [OK]
+  Update 7: got=13 expected=13 [OK]
+  Update 8: got=11 expected=11 [OK]
+  Update 9: got=1 expected=1 [OK]
+  Update 10: got=0 expected=0 [OK]
+  Resultado: PASS
+
+=== TEST 2: Caso mínimo N=1, K=1 ===
+  PASS
+
+=== TEST 3: Todos ceros, luego un update ===
+  Despues de update(1,0): 0 [OK]
+  Despues de update(3,100): 100 [OK]
+  PASS
+
+=== TEST 4: Duplicados y empates ===
+  4 updates con valor=5, K=3: sumTop=15 [OK]
+  Eliminar un 5 (queda 5+5+5=15): 15 [OK]
+  PASS
+
+=== TEST 5: Verificacion de invariante ===
+  Invariante verificado en cada paso: PASS
+
+=== TEST 6: Comparacion eficiente vs. ingenua ===
+  update(1,10): naive=10 fast=10 [OK]
+  update(3,7): naive=17 fast=17 [OK]
+  update(2,15): naive=32 fast=32 [OK]
+  update(5,3): naive=32 fast=32 [OK]
+  update(4,12): naive=37 fast=37 [OK]
+  update(6,8): naive=37 fast=37 [OK]
+  update(7,20): naive=47 fast=47 [OK]
+  update(8,1): naive=47 fast=47 [OK]
+  update(2,0): naive=42 fast=42 [OK]
+  update(1,5): naive=40 fast=40 [OK]
+  Resultado: PASS
+
+=== TEST 7: Prueba aleatoria pequena (reto transversal 5) ===
+  50 operaciones aleatorias: PASS (0 fallos)
+
+=== TEST 8 (Reto especifico): Sacar del top K y re-insertar ===
+  A=[10,20,5,3,1], K=2: sumTop=30 (esperado=30)
+  Despues de A[2]=0: A=[10,0,5,3,1], sumTop=15 (esperado=15)
+  Despues de A[2]=25: A=[10,25,5,3,1], sumTop=35 (esperado=35)
+  PASS
+
+============================================
+  Todos los tests: PASS
+============================================
+Exit code: 0

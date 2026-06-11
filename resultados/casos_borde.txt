@@ -1,0 +1,27 @@
+=== Casos Borde - Best Performances ===
+
+1. K=N (todos en top):
+10
+15
+22
+
+2. K=1:
+5
+10
+10
+10
+
+3. Valores 0:
+0
+0
+0
+
+4. Valor maximo (10^9):
+1000000000
+1000000000
+
+5. Mismo indice actualizado varias veces:
+100
+50
+200
+0

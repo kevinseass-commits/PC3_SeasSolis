@@ -31,3 +31,30 @@
   - Verifiqué que la complejidad se mantiene en O(log n).
 - Subí los cambios a GitHub.
 
+
+## 11 de junio de 2026
+- Implementé `include/TopKManager.h`: clase que encapsula dos multisets (top y rest) con las operaciones `update()`, `checkInvariant()` y `debugPrint()`, inspirado en el patrón de PQ_ComplHeap de Semana 6.
+- Implementé `src/best_performances.cpp`: solución completa O(Q log N) usando dos multisets directamente.
+- Implementé `src/best_performances_naive.cpp`: versión ingenua O(Q × N log N) para comparación (reto transversal 4).
+- Implementé `demos/demo_best_performances.cpp`: muestra el estado interno (top, rest, sumTop) en cada update y compara con la solución naive.
+- Implementé `tests/test_best_performances.cpp` con 8 pruebas:
+  - TEST 1: Muestra oficial del enunciado (10 updates, todos correctos).
+  - TEST 2: Caso mínimo N=1, K=1.
+  - TEST 3: Todos ceros, luego update.
+  - TEST 4: Duplicados y empates.
+  - TEST 5: Verificación explícita del invariante en cada paso.
+  - TEST 6: Comparación contra naive (reto transversal 4).
+  - TEST 7: Prueba aleatoria pequeña, 50 ops (reto transversal 5).
+  - TEST 8: Reto específico - sacar del top K y re-insertar.
+- Configuré `CMakeLists.txt` con 4 targets y CTest.
+- Compilé con cmake + g++ 13.3.0, C++17: 0 errores, 0 warnings.
+- Ejecuté ctest: 1/1 tests PASS.
+- Generé evidencias en `resultados/`: ejecucion_pc3.txt, tests_pc3.txt, casos_borde.txt.
+- Completé `docs/respuestas_obligatorias.md` con las 20 preguntas comunes y 3 preguntas específicas del problema 29.
+
+## 12 de junio de 2026
+- Terminé el README final y validé que toda la documentación de entrega esté completa y consistente.
+- Realicé la última revisión del repositorio (`include/`, `src/`, `tests/`, `demos/`, `docs/`, `resultados/`, `video/`), asegurando que no haya carpetas ni archivos generados de compilación.
+- Actualicé `docs/bitacora.md` para dejar constancia del cierre final y la preparación del envío.
+- Preparé el directorio `video/` con el placeholder del enlace para el video de entrega y anoté los puntos clave que se presentarán.
+- Confirmé que el repositorio ya está terminado y listo, solo falta entregar la práctica.
