@@ -56,6 +56,7 @@ BinaryTree	Semana5/include/BinaryTree.h	Estructura base para árboles (Treap)
 BinarySearchTree	Semana5/include/BinarySearchTree.h	Operaciones BST (rotaciones, búsqueda)
 BinaryHeap	Semana5/include/BinaryHeap.h	Comparación con PQ_ComplHeap
 Capitulo5.h	Semana5/include/Capitulo5.h	Infraestructura general
+
 **5. ¿Qué estructura se usa para prioridad pura?**
 
 PQ_ComplHeap (heap binario completo). Operaciones: getMax() O(1), insert() O(log n), delMax() O(log n).
@@ -72,6 +73,7 @@ Treap. Combina BST por clave (búsqueda ordenada) con heap por prioridad (balanc
 
 Basado en el análisis del código fuente de test_public_week6.cpp y test_internal_week6.cpp:
 
+cpp
 Prueba	Estructura	Qué valida	Resultado
 assert(pq.isHeap())	PQ_ComplHeap	Propiedad heap tras inserciones/eliminaciones	
 assert(pq.getMax() == ...)	PQ_ComplHeap	Correctitud de getMax()	
@@ -86,6 +88,7 @@ El código base de la Semana 6 es funcional y correcto.
 
 **Archivos que planeo modificar (Bloques 2-12):**
 
+cpp
 Bloque	Archivo	Cambio planeado
 2	PQ_ComplHeap_macro.h	Agregar funciones auxiliares constexpr
 2	PQ_ComplHeap_percolateDown.h	Usar funciones auxiliares
